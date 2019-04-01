@@ -6,7 +6,7 @@ https://launchpad.net/~openrazer
 
 https://polychromatic.app/download/manual/
 
-
+https://wiki.archlinux.org/index.php/Razer_peripherals
 
 
 
