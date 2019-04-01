@@ -1,5 +1,29 @@
 https://github.com/daniellawrence/openrazer-python
 
+https://github.com/gedaiu/razer.d/blob/master/source/razer/hardware.d
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
